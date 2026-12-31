@@ -647,8 +647,8 @@ source projects.
    `Magma Core Project <https://www.magmacore.org/>`__.
    Linux Foundation. 2021.
 
-   `SD-Core Project  <https://opennetworking.org/sd-core/>`__.
-   Open Networking Foundation. 2021.
+   `SD-Core Project  <https://aetherproject.org/sd-core/>`__.
+   Linux Foundation.
 
 What is important to our discussion is that while the UPF can also be
 implemented as a server-hosted microservice—just like any
@@ -696,5 +696,5 @@ service.
 .. _reading_aether:
 .. admonition:: Further Reading
 
-   `Aether: 5G-Connected Edge  <https://opennetworking.org/aether/>`__.
-   Open Networking Foundation. 2021.
+   `Aether: 5G-Connected Edge  <https://aetherproject.org/>`__.
+   Linux Foundation.

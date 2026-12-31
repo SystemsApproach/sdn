@@ -230,8 +230,8 @@ epub_exclude_files = ['search.html','robots.txt']
 
 intersphinx_mapping = {
     'sphinx': ('https://www.sphinx-doc.org/en/master', None),
-    'aether': ('https://docs.aetherproject.org/master', None),
-    'sdcore': ('https://docs.sd-core.opennetworking.org/master', None),
+    'aether': ('https://docs.aetherproject.org', None),
+    'sdcore': ('https://docs.sd-core.aetherproject.org', None),
     'sdran': ('https://docs.sd-ran.org/master', None),
     'sdran': ('https://docs.sd-fabric.org/master', None),
     'sysapproach5g': ('https://5g.systemsapproach.org/', None),
